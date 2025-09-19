@@ -1,0 +1,94 @@
+.toogle {
+    margin-left: 1400px;
+}
+
+body{
+    border: 1px;
+    background-color: white;
+    color: black;
+    width: 980px;
+    height: 1100px;
+    border: 1px solid black;
+  
+  }
+.dark-mode{
+    background-color:black;
+    color:white;
+}
+.image{
+    width: 200px;
+    height: 200px;
+}
+
+.avatar{
+    border-radius: 50%;
+    display:block;
+    /*margin-right: 50%;*/
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.name{text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.course{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.handles{
+    text-align:center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.about{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.button {
+    background-color:rgb(201, 200, 200);
+    border: none;
+    color: rgb(12, 11, 11);
+    text-align: center;
+    font-weight: bolder;
+    font-size: 16px;
+    width: 450px;
+    height: 40px;
+    
+  }
+
+
+  
+  #section1{
+    height: 150px;
+    float: left;
+
+  }
+  #section2{
+    height: 150px;
+    float: right;
+   
+
+  }
+  #section3{
+    height: 150px;
+    float: left;
+  
+
+  }
+  #section4{
+    height:150px;
+    float:right;
+   
+
+  }
+  #section5{
+    height: 150;
+    float:left;
+  
+
+  }
+#section6{
+    height:150;
+    float:right;
+}

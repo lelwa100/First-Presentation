@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculam Profile</title>
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+    <!--this is toogle theme-->
+    <section class = "toogle">
+     <button onclick="ToogleTheme()">ToogleTheme</button>
+    </section>
+
+    <!--this is an image-->
+    <img src="/cekiso.jpeg" alt="cekiso" class="avatar">
+    <h2 class= "name" >Xolelwa Cekiso</h2>
+    <h4 class="course">Full Stack Developer</h4>
+    <h4 class ="handles"> LinkedIn: <a href="https://za.linkedin.com/in/xolelwa-cekiso-abab7b2bb"> Xolelwa Cekiso</a> </h4>
+<p class="about"> I am a hard-working and driven individual who isn't afraid to face a challenge. I'm passionate about my work and I know how to get the job done. I would describe myself as an open and honest person who doesn't believe in misleading other people and tries to be fair in everything I do.</p>
+
+<!--this is hobbies tags-->
+<section id="section1">
+    <button class="button" onclick="hobbies ()"> Hobbies</button>
+    
+    <ul id ="hint" style="display:none;"> 
+    <li>Playing toon blast </li> 
+    <li> Watching reality shows</li> 
+    <li>Going out</li>
+    </ul>
+
+</section>
+
+<!--this is working exprience tags-->
+<section id="section2">
+    <button class="button" onclick="work ()"> Working Experience</button> 
+    <ul id ="work" style="display:none;">
+         <li>Full Stack Developer - Shaper Campany (2025 Present)</li> 
+         <li>Education Assintant (2021 -2022) </li>
+          <li>Promotions (Xp Squared)</li>
+        </ul>
+    </p>
+</section>
+
+<!--this is education tags-->
+<section id ="section3">
+    <button class="button" onclick= "education()"> Education</button>
+    <ul id ="education" style="display:none;"> 
+         <li>L5  System Development-Vistech (2017 - 2020)</li>
+    </ul>
+         </p>
+</section>
+
+<!--this are skills tags-->
+<section id="section4">
+    <button class="button" onclick= "skills()">Skills</button>
+    <ul id ="skills" style="display:none;"> 
+        <li>HTML , CSS and  JavaScript </li>
+       </ul>
+    </p>
+</section>
+
+<!--this is language tags-->
+<section id="section5">
+    <button class = "button" onclick= "language ()">Language</button>
+    <ul id ="language" style="display:none;"> 
+        <li>English </li> 
+    <li>Xhosa</li>
+    <li>Zulu</li>
+</p>
+</section>
+
+<!--this is contacts tags-->
+<section id="section6">
+    <button class="button" onclick= "contact ()">Contacts</button>
+    <ul id ="contacts" style="display:none;">
+        <li> Email Address : xolelwacekiso@gmail.com</li> 
+        <li> Cell Number : 078-970-5145</li> 
+    </ul>
+</p>
+</section>
+
+
+<script>
+//toogle theme
+    function ToogleTheme(){
+        let themeColor= document.body;
+        themeColor.classList.toggle("dark-mode");
+    }
+//hobbie function
+    function hobbies() {
+        const hob = document.getElementById("hint");
+        if (hob.style.display === "none") {
+            hob.style.display = "block"
+            
+        } else { hob.style.display = "none"
+            
+        }
+    }
+    //work function
+function work () {
+    const wok = document.getElementById("work");
+    if (wok.style.display === "none") {
+        wok.style.display = "block" 
+
+    } else {wok.style.display = "none"
+        
+    } 
+        
+ }
+
+ // education function
+function education () {
+    const  education = document.getElementById("education");
+    if (education.style.display ==="none") {
+        education.style.display = "block"
+    } else {education.style.display = "none"
+        
+    }
+}
+// skills function
+/*function skills (){
+    const skills = document.getElementById("skills");
+    if (skills.style.display ==="none") {
+        skills.style.display = "block" 
+
+    } else {skills.style.display = "none"
+        
+    }
+}*/
+
+function skills (){
+    const skills = document.getElementById("skills");
+    if (skills.style.display === "none") {
+        skills.style.display = "block"
+    } else {skills.stlye.display ="none"
+        
+    }
+}
+
+// language function
+function language (){
+    const language =document.getElementById("language");
+    if (language.style.display ==="none") {
+        language.style.display ="block"
+    } else {language.style.display = "none"
+        
+    }
+}
+//contact function
+function contact (){
+ const contacts = document.getElementById("contacts");
+if (contacts.style.display === "none") {
+    contacts.style.display = "block"
+} else {contacts.style.display = "none"
+    
+}
+      
+}
+</script>
+
+</body>
+</html>
